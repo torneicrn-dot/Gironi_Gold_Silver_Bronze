@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang='it'>
+<head>
+<meta charset='UTF-8'>
+<title>Cerca la tua squadra</title>
+<style>
+body { font-family: Arial; max-width: 700px; margin: 40px auto; background: #f5f5f5; }
+h1 { text-align: center; }
+#search { width: 100%; padding: 10px; font-size: 16px; margin: 20px 0; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 12px; border-bottom: 1px solid #eee; text-align: left; }
+th { background: #ddd; }
+.hidden { display: none; }
+.no-results { margin-top: 10px; color: #888; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Cerca la tua squadra</h1>
+<input type='text' id='search' placeholder='Scrivi il nome della squadra...'>
+<table id='teamTable'>
+<thead><tr><th>Sigla</th><th>Nome</th></tr></thead>
+<tbody>
+<tr><td>A1</td><td>CHARLIE’S ANGELS</td></tr>
+<tr><td>A2</td><td>BOSSET TEAM</td></tr>
+<tr><td>A3</td><td>CI PIACE IL CA.. AH NO!</td></tr>
+<tr><td>A4</td><td>EPSTEAM</td></tr>
+<tr><td>A5</td><td>SIX SEVEN</td></tr>
+<tr><td>A6</td><td>ANNA MOBBENE</td></tr>
+<tr><td>B1</td><td>PORCELLONA FC</td></tr>
+<tr><td>B2</td><td>MANNAGGIA, HANNO FINITO LO SPRITZ</td></tr>
+<tr><td>B3</td><td>ICE ICE BABY</td></tr>
+<tr><td>B4</td><td>GNAGNAPRUFF</td></tr>
+<tr><td>B5</td><td>ANONIMI AL BANCONE</td></tr>
+<tr><td>B6</td><td>IL BARONE DELLA RICEZIONE</td></tr>
+<tr><td>C1</td><td>DRINK TEAM</td></tr>
+<tr><td>C2</td><td>ITALOBRASILIANI</td></tr>
+<tr><td>C3</td><td>SPIGOLIAMO</td></tr>
+<tr><td>C4</td><td>SPRITZZAMI TUTTO</td></tr>
+<tr><td>C5</td><td>I CAMMELLONI</td></tr>
+<tr><td>C6</td><td>OUT OF SISTEM</td></tr>
+<tr><td>D1</td><td>LI VUOI QUEI KIWI</td></tr>
+<tr><td>D2</td><td>BOH</td></tr>
+<tr><td>D3</td><td>KINDER TETTE AL LATTE</td></tr>
+<tr><td>D4</td><td>LA GIARDINIERA</td></tr>
+<tr><td>D5</td><td>TRONCHETTO ALLA CREMA PD</td></tr>
+<tr><td>D6</td><td>RUTTI DI BOSCO</td></tr>
+<tr><td>E1</td><td>I CELESTINI</td></tr>
+<tr><td>E2</td><td>LAMINE CHIADURA</td></tr>
+<tr><td>E3</td><td>SPRITZANTIIII</td></tr>
+<tr><td>E4</td><td>SCHIACCIAMOCI</td></tr>
+<tr><td>E5</td><td>C'È DEL RITARDO IN QUESTO VOLLEY</td></tr>
+<tr><td>E6</td><td>QUELLI VICINO AL BAR</td></tr>
+<tr><td>F1</td><td>GLI SPRITZATI</td></tr>
+<tr><td>F2</td><td>IL RITORNO DI CLAUDIO BISIO</td></tr>
+<tr><td>F3</td><td>ABBIAMO TROVATO IL PALLEGGIO</td></tr>
+<tr><td>F4</td><td>GLI STAMBECKI DELLE NEVI</td></tr>
+<tr><td>F5</td><td>GARPEZ</td></tr>
+<tr><td>F6</td><td>I BARBARI SCELTI</td></tr>
+<tr><td>G1</td><td>TU LA CONOSCI CLAUDIA?</td></tr>
+<tr><td>G2</td><td>CARISMATICI FELINI</td></tr>
+<tr><td>G3</td><td>MAI SOBRI</td></tr>
+<tr><td>G4</td><td>ASSE LECCO-MIL'ANO</td></tr>
+<tr><td>G5</td><td>I PRANDELLI</td></tr>
+<tr><td>G6</td><td>SU KI BATTIAMO?</td></tr>
+<tr><td>H1</td><td>GLI SBUCCIATI</td></tr>
+<tr><td>H2</td><td>GRANCHI AVATORI</td></tr>
+<tr><td>H3</td><td>SPIGOLONI</td></tr>
+<tr><td>H4</td><td>SCARSI MA SIMPATICI</td></tr>
+<tr><td>H5</td><td>W LA LALLA</td></tr>
+<tr><td>H6</td><td>RADIO BIRIKKINA</td></tr>
+<tr><td>I1</td><td>GLI SBRONZI DI RIACE</td></tr>
+<tr><td>I2</td><td>SE SOLO RIUSCISSIMO A NON SBAGLIARE</td></tr>
+<tr><td>I3</td><td>BURBA LOLI, LOLI LOLI</td></tr>
+<tr><td>I4</td><td>I GURZI DEL BORNEO</td></tr>
+<tr><td>I5</td><td>PRINCISCHIAPPE</td></tr>
+<tr><td>I6</td><td>I PAGURI</td></tr>
+<tr><td>L1</td><td>RACCOLTA DIFFERENZIATA</td></tr>
+<tr><td>L2</td><td>TIRO A CAMPARI</td></tr>
+<tr><td>L3</td><td>TIIIM SBOCCHINO</td></tr>
+<tr><td>L4</td><td>FIORELLINI DI CAMPO</td></tr>
+<tr><td>L5</td><td>SPRITZIAMO DI GIOIA</td></tr>
+<tr><td>L6</td><td>TRR TRR TRICERATOPI E RAVANELLI</td></tr>
+<tr><td>M1</td><td>FLINSTONES</td></tr>
+<tr><td>M2</td><td>GIN TONICI</td></tr>
+<tr><td>M3</td><td>SASSO, CARTA, FORBICE E TIRLO</td></tr>
+<tr><td>M4</td><td>PALLE IN CAMPO</td></tr>
+<tr><td>M5</td><td>SET E SPRITZ</td></tr>
+<tr><td>M6</td><td>AL NOME POI CI PENSIAMO</td></tr>
+<tr><td>N1</td><td>IENE E LEONI</td></tr>
+<tr><td>N2</td><td>I DEGUSTATORI</td></tr>
+<tr><td>N3</td><td>SQUIRTEAM</td></tr>
+<tr><td>N4</td><td>MANUZZE SELVAGGE</td></tr>
+<tr><td>N5</td><td>OLIO 31</td></tr>
+<tr><td>N6</td><td>GLI SBRONZI DI RIACE</td></tr>
+</tbody></table>
+<div id='noResults' class='no-results hidden'>Nessuna squadra trovata.</div>
+<script>
+const searchInput = document.getElementById('search');
+const table = document.getElementById('teamTable');
+const rows = table.getElementsByTagName('tr');
+const noResults = document.getElementById('noResults');
+searchInput.addEventListener('input', function () {
+  const query = this.value.toLowerCase().trim();
+  let visibleCount = 0;
+  for (let i = 1; i < rows.length; i++) {
+    const cells = rows[i].getElementsByTagName('td');
+    const sigla = cells[0].textContent.toLowerCase();
+    const nome = cells[1].textContent.toLowerCase();
+    if (sigla.includes(query) || nome.includes(query)) {
+      rows[i].classList.remove('hidden');
+      visibleCount++;
+    } else {
+      rows[i].classList.add('hidden');
+    }
+  }
+  if (query !== '' && visibleCount === 0) {
+    noResults.classList.remove('hidden');
+  } else {
+    noResults.classList.add('hidden');
+  }
+});
+</script>
+</body></html>
